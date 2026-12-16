@@ -1,5 +1,7 @@
 # Capital-IQ
 
+See it live here 🚀 - https://capital-iq-divya.streamlit.app/
+
 Developed by Divya Mathur, Abhishek Nain and Shashank Agarwal.
 
 Five-module Streamlit academic application: Banking Analytics, ML & Prediction, Stock Portfolio, ARDL & Dynamic Models, and Algorithmic Trading. Includes all agreed P0, P1 and P2 features, with advanced controls kept in expanders. The two original datasets remain independent. Not financial advice.
